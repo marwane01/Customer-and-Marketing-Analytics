@@ -1,0 +1,37 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                retweet   R-squared:                       0.093
+Model:                            OLS   Adj. R-squared:                  0.077
+Method:                 Least Squares   F-statistic:                     5.715
+Date:                Sat, 05 Apr 2025   Prob (F-statistic):           4.70e-10
+Time:                        16:38:12   Log-Likelihood:                -4597.9
+No. Observations:                 738   AIC:                             9224.
+Df Residuals:                     724   BIC:                             9288.
+Df Model:                          13                                         
+Covariance Type:            nonrobust                                         
+=======================================================================================
+                          coef    std err          t      P>|t|      [0.025      0.975]
+---------------------------------------------------------------------------------------
+const                  -5.8738     18.930     -0.310      0.756     -43.039      31.291
+polarity              -45.7337     18.756     -2.438      0.015     -82.557      -8.910
+subjectivity           29.3130     16.426      1.785      0.075      -2.935      61.561
+emoji_count            -1.3660      2.999     -0.455      0.649      -7.255       4.523
+all_caps_count         49.1812      8.054      6.106      0.000      33.369      64.994
+exclam_count          -14.1607      8.339     -1.698      0.090     -30.533       2.211
+question_count        -17.2969     10.650     -1.624      0.105     -38.205       3.611
+topic_informational    15.5032     11.022      1.407      0.160      -6.136      37.143
+topic_unknown          24.7704     88.838      0.279      0.780    -149.640     199.181
+brand_PayPal           79.3072     20.026      3.960      0.000      39.990     118.624
+brand_UPS              -9.6951     21.860     -0.444      0.658     -52.611      33.221
+brand_Walmart          18.9152     19.287      0.981      0.327     -18.951      56.781
+brand_Zoom            -11.9290     21.280     -0.561      0.575     -53.707      29.849
+brand_amazon           28.7572     17.555      1.638      0.102      -5.708      63.223
+==============================================================================
+Omnibus:                     1517.588   Durbin-Watson:                   1.884
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):          3184679.833
+Skew:                          15.575   Prob(JB):                         0.00
+Kurtosis:                     323.307   Cond. No.                         40.4
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
